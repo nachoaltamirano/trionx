@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda | TRIONX</title>
+    <meta name="description" content="Catálogo completo de TRIONX con filtros por categoría, talle y precio." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="shop">
+    <div class="topbar">
+      <p>Envío coordinado y pago asistido por WhatsApp</p>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TRIONX inicio">
+        <img src="img/logo.png" alt="TRIONX" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html" class="is-active">Tienda</a>
+        <a href="index.html#iron-team">Iron Team</a>
+        <a href="index.html#stands">Stands</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-button" type="button" data-open-cart>
+          Carrito <span data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero compact">
+        <div class="container reveal">
+          <p class="eyebrow">Catálogo</p>
+          <h1>Tecnología para cada disciplina.</h1>
+          <p>Explorá la colección completa de TRIONX con filtros rápidos y compra asistida.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container shop-layout">
+          <aside class="filters-panel reveal">
+            <div>
+              <label for="filter-category">Categoría</label>
+              <select id="filter-category" data-filter-category>
+                <option value="all">Todas</option>
+              </select>
+            </div>
+            <div>
+              <label for="filter-size">Talle</label>
+              <select id="filter-size" data-filter-size>
+                <option value="all">Todos</option>
+              </select>
+            </div>
+            <div>
+              <label for="filter-price">Precio</label>
+              <select id="filter-price" data-filter-price>
+                <option value="all">Todos</option>
+                <option value="0-25000">Hasta $25.000</option>
+                <option value="25001-50000">$25.001 a $50.000</option>
+                <option value="50001-90000">$50.001 a $90.000</option>
+              </select>
+            </div>
+          </aside>
+
+          <div class="shop-results">
+            <div class="section-heading reveal">
+              <h2>Colección completa</h2>
+              <p data-results-count>0 productos</p>
+            </div>
+            <div class="product-grid" data-product-grid></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer>
+      <div class="cart-panel">
+        <div class="cart-header">
+          <h3>Tu carrito</h3>
+          <button type="button" class="icon-close" data-close-cart>&times;</button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total</span>
+            <strong data-cart-total>$0</strong>
+          </div>
+          <a class="button primary full-width" href="checkout.html">Finalizar compra</a>
+        </div>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

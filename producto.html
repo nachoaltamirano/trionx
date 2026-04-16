@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Producto | TRIONX</title>
+    <meta name="description" content="Detalle de producto TRIONX con galería, talles y colores." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="product">
+    <div class="topbar">
+      <p>Diseño técnico para nadar, rodar y correr</p>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TRIONX inicio">
+        <img src="img/logo.png" alt="TRIONX" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="index.html#iron-team">Iron Team</a>
+        <a href="index.html#stands">Stands</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-button" type="button" data-open-cart>
+          Carrito <span data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section">
+        <div class="container product-layout" data-product-detail></div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer>
+      <div class="cart-panel">
+        <div class="cart-header">
+          <h3>Tu carrito</h3>
+          <button type="button" class="icon-close" data-close-cart>&times;</button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total</span>
+            <strong data-cart-total>$0</strong>
+          </div>
+          <a class="button primary full-width" href="checkout.html">Finalizar compra</a>
+        </div>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

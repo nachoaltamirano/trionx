@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | TRIONX</title>
+    <meta name="description" content="Finalizá tu pedido TRIONX y coordiná el pago por WhatsApp." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="checkout">
+    <div class="topbar">
+      <p>El pago se coordina por WhatsApp luego de confirmar el pedido</p>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TRIONX inicio">
+        <img src="img/logo.png" alt="TRIONX" />
+      </a>
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="index.html#iron-team">Iron Team</a>
+        <a href="index.html#stands">Stands</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-button" type="button" data-open-cart>
+          Carrito <span data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero compact">
+        <div class="container reveal">
+          <p class="eyebrow">Checkout</p>
+          <h1>Confirmá tu pedido.</h1>
+          <p>Completá tus datos y te redirigimos a WhatsApp con el mensaje listo para enviar.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container checkout-layout">
+          <div class="checkout-summary reveal">
+            <h2>Resumen del pedido</h2>
+            <div data-checkout-items></div>
+            <div class="summary-total">
+              <span>Total</span>
+              <strong data-checkout-total>$0</strong>
+            </div>
+            <p class="checkout-note">Método de pago: el pago se coordina por WhatsApp.</p>
+          </div>
+
+          <form class="checkout-form reveal" data-checkout-form>
+            <h2>Datos personales</h2>
+            <div class="form-grid">
+              <label>
+                Nombre completo
+                <input name="fullName" type="text" required />
+              </label>
+              <label>
+                DNI / documento
+                <input name="dni" type="text" required />
+              </label>
+              <label>
+                Email
+                <input name="email" type="email" required />
+              </label>
+              <label>
+                Teléfono
+                <input name="phone" type="tel" placeholder="+54 9 ..." required />
+              </label>
+            </div>
+
+            <h2>Datos de envío</h2>
+            <div class="form-grid">
+              <label>
+                Provincia
+                <input name="province" type="text" required />
+              </label>
+              <label>
+                Ciudad
+                <input name="city" type="text" required />
+              </label>
+              <label>
+                Dirección
+                <input name="address" type="text" placeholder="Calle y número" required />
+              </label>
+              <label>
+                Código postal
+                <input name="postalCode" type="text" required />
+              </label>
+              <label class="full-span">
+                Referencia adicional
+                <textarea name="reference" rows="4" placeholder="Piso, depto, indicaciones, etc."></textarea>
+              </label>
+            </div>
+
+            <button class="button primary full-width" type="submit">Confirmar pedido</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer>
+      <div class="cart-panel">
+        <div class="cart-header">
+          <h3>Tu carrito</h3>
+          <button type="button" class="icon-close" data-close-cart>&times;</button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total</span>
+            <strong data-cart-total>$0</strong>
+          </div>
+          <a class="button primary full-width" href="checkout.html">Finalizar compra</a>
+        </div>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
